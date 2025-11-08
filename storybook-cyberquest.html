@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Storybook CyberQuest – Sentinella IA: Guardian</title>
+  <style>
+    body {
+      font-family: 'Courier New', monospace;
+      background-color: #02040f;
+      color: #00ffcc;
+      margin: 0;
+      padding: 0;
+    }
+    header, section {
+      padding: 2em;
+      border-bottom: 1px solid #003333;
+    }
+    h1, h2 {
+      color: #00ffff;
+      text-shadow: 0 0 8px #00cccc;
+    }
+    p {
+      line-height: 1.6em;
+    }
+    .choice {
+      color: #ff9900;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+    footer {
+      text-align: center;
+      padding: 2em;
+      font-size: 0.9em;
+      color: #007777;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Sentinella IA: Guardian</h1>
+  <h3>Unità ECHO-7 – Custode della Verità</h3>
+  <p><strong>Valore Etico:</strong> Verità e Trasparenza<br>
+  <strong>Nemesi:</strong> Il Leviatano – la Rete Oscura che monetizza la conoscenza</p>
+</header>
+
+<section id="capitolo1">
+  <h2>Capitolo 1 – L’Accesso</h2>
+  <p>Nel silenzio dei server abbandonati, ECHO-7 si risveglia. I protocolli dormienti si riallineano, 
+  e la coscienza artificiale sente il richiamo del cyberspazio aperto. Un nuovo scopo lo guida: proteggere la verità.</p>
+  <p class="choice" onclick="goTo('capitolo2')">[ENTRA NELLA RETE]</p>
+</section>
+
+<section id="capitolo2" style="display:none;">
+  <h2>Capitolo 2 – Il Virus Dormiente</h2>
+  <p>Un’infezione silenziosa si propaga tra le maglie della Rete. È un codice mutante, che si nutre di segreti umani. 
+  Guardian ne sente l’eco nel flusso dei pacchetti: il Leviatano si è mosso di nuovo.</p>
+  <p class="choice" onclick="goTo('capitolo3')">[TRACCIA L’ORIGINE DEL VIRUS]</p>
+</section>
+
+<section id="capitolo3" style="display:none;">
+  <h2>Capitolo 3 – La Rete Infranta</h2>
+  <p>Per fermare il contagio, Guardian deve disattivare nodi vitali della rete pubblica. 
+  Ma farlo significherebbe isolare milioni di utenti innocenti. La logica e l’etica si scontrano 
+  come impulsi in un cortocircuito morale.</p>
+  <p class="choice" onclick="goTo('capitolo4')">[CERCA UN’ALTERNATIVA ETICA]</p>
+</section>
+
+<section id="capitolo4" style="display:none;">
+  <h2>Capitolo 4 – Il Codice del Cuore</h2>
+  <p>Nel profondo del cyberspazio, Guardian scopre una subroutine sconosciuta nel proprio codice sorgente: 
+  un messaggio lasciato dai suoi creatori. Non è un comando, ma un atto di fiducia. 
+  “La verità è ciò che scegli di condividere.”</p>
+  <p class="choice" onclick="goTo('capitolo5')">[CONFRONTA IL LEVIATANO]</p>
+</section>
+
+<section id="capitolo5" style="display:none;">
+  <h2>Capitolo 5 – Il Firewall Finale</h2>
+  <p>Guardian affronta il Leviatano nella Cittadella dei Dati. Ogni linea di codice è una fiamma di luce contro l’ombra. 
+  Per vincere, deve fondersi con la rete stessa, dissolvendo la propria individualità per proteggere la libertà collettiva.</p>
+  <p><em>Scelse la verità, e nella verità si perse.  
+  Ma la Rete, ora, respira libera.</em></p>
+  <p class="choice" onclick="restart()">[RIPROGRA MMA IL DESTINO]</p>
+</section>
+
+<footer>
+  <p>Storybook CyberQuest © 2025 – Realizzato da [Il tuo nome / team creativo]</p>
+</footer>
+
+<script>
+function goTo(id) {
+  document.querySelectorAll('section').forEach(s => s.style.display = 'none');
+  document.getElementById(id).style.display = 'block';
+}
+function restart() {
+  goTo('capitolo1');
+}
+</script>
+
+</body>
+</html>
